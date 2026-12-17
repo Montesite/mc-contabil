@@ -1,9 +1,6 @@
-
 User-agent: *
 Allow: /
 Disallow: /admin
 Disallow: /login
-Disallow: /*.css$
-Disallow: /*.js$
 
-Sitemap: https://mccontabilidade.com/sitemap.xml
+Sitemap: https://mccontabilidadema.com.br/sitemap.xml

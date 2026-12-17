@@ -138,3 +138,9 @@
     @apply outline-2 outline-offset-2 outline-gold-500;
   }
 }
+
+/* Hero: desce o conteúdo para não ficar escondido atrás do cabeçalho fixo */
+.hero-offset { padding-top: 8.5rem; padding-bottom: 5rem; }
+@media (max-width: 767px) {
+  .hero-offset { padding-top: 10rem; }
+}
